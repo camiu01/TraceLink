@@ -31,7 +31,7 @@ change; it was not modified, staged or printed. `.factory/` and
 | Dashboard | Offline assets, i18n, pause, autoscroll, text rendering, CSV | Six script-level regressions and isolated Chromium with simulated fetch, 17 Nov; historical browser checks below | Full dashboard/Wi-Fi authentication not independently verified |
 | MCP HTTP / stdio | Host TX opt-in, per-call confirmation field, no automatic command retries | 38 tests with local HTTP peers and actual MCP clients, 17 Nov | No ESP32 MCP test |
 | MCP USB | Explicit named exclusive serial stream, no discovery/fallback/reconnect | Mock OS binding and native frame parser tests, 17 Nov; not full ESP32 execution | Never exercised with the current firmware |
-| CI | Local-only build/native/MCP/dashboard workflow prepared | Commands checked locally; GitHub runner not executed | No hardware required or used |
+| CI | GitHub Actions workflow `Local checks`: firmware build, native C++ tests, MCP tests, dashboard regressions | Passed on GitHub runner for commit `deacee1` (23 Nov 2026, [run](https://github.com/camiu01/TraceLink/actions/runs/45214963543)) | No hardware required or used |
 
 `confirm:true` is not evidence of human approval. The MCP client must enforce it.
 HTTP/USB 202 means queued, not executed or delivered. Repeated requests are not
